@@ -1,0 +1,47 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    background-color: #5988FF; /* Azul Kodland */
+    color: #FFFFFF;            /* Blanco */
+    margin: 30px;
+}
+
+h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    color: #D6FF6B;            /* Verde Kodland */
+    border: 3px solid #FD98FB; /* Borde Rosa Kodland */
+    padding: 15px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    color: #FD98FB;            /* Rosa Kodland */
+}
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+a {
+    color: #FFFFFF;                 /* Texto del enlace en blanco */
+    text-decoration-color: #D6FF6B; /* Subrayado en verde */
+    text-decoration-thickness: 2px; /* Hace el subrayado un poquito más grueso */
+    font-weight: bold;
+}
+
+ul {
+    border: 2px dashed #D6FF6B; /* Borde punteado verde */
+    padding: 15px 35px;
+    background-color: #4672e0;  /* Un azul un poquito más oscuro para resaltar */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #FFFFFF;  /* Marco blanco para tus tulipanes */
+    margin-top: 15px;
+}
